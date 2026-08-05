@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / tooling
+.idea/
+.claude/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
